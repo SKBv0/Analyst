@@ -1,10 +1,15 @@
 # Analyst
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0ef54ead-1a04-4efa-9435-873e9c370f70" />
 
 Financial analysis tool that combines market data with AI-generated insights.
 
 ## What It Does
 
 Analyst fetches market data from Yahoo Finance and generates analysis reports using AI models. You can query stocks, ETFs, crypto assets, or market indices, then review technical and fundamental analysis in a clean interface.
+
+
+https://github.com/user-attachments/assets/680efd05-d696-43b4-819d-d63501ce41fb
+
 
 ## Key Features
 
